@@ -26,12 +26,6 @@ monitors:
     name: "Static files CDN"
     url: 'https://static.maxh.name/' # URL to fetch
     method: GET # default=GET
-    expectStatus: 403 # operational status, default=200
+    expectStatus: 403 # operational status, expect 403 (forbidden, no index)
     followRedirect: false # should fetch follow redirects, default=false
-    
-  - id: IRC # unique identifier
-    name: "IRC"
-    url: 'https://irc.maxh.name/' # URL to fetch
-    method: GET # default=GET
-    expectStatus: 200 # operational status, default=200
-    followRedirect: false # should fetch follow redirects, default=false
+    linkable: false # should the titles be links to the service, default=true
